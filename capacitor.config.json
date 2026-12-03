@@ -1,0 +1,8 @@
+{
+  "appId": "com.shaker.aerofuel",
+  "appName": "AeroFuel",
+  "webDir": "www",
+  "backgroundColor": "#061526",
+  "ios": { "contentInset": "never" },
+  "android": { "allowMixedContent": false }
+}
